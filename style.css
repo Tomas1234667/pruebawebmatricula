@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+header {
+    background: #e10600;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    padding: 50px;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+form input,
+form textarea {
+    display: block;
+    margin: 10px auto;
+    padding: 8px;
+    width: 60%;
+}
+
+button {
+    background: #e10600;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.auto-movimiento {
+    width: 300px;
+    margin-top: 20px;
+    animation: moverAuto 4s infinite alternate ease-in-out;
+}
+
+@keyframes moverAuto {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(200px);
+    }
+}
